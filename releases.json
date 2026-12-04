@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-03T07:31:38.456467+00:00",
+  "generated_at": "2026-12-04T06:51:11.859647+00:00",
   "projects": {
     "zapret": {
       "repo": "Flowseal/zapret-discord-youtube",
-      "version": "1.10.4",
-      "published": "2026-10-20",
-      "release_id": 418006256,
+      "version": "2.0.0",
+      "published": "2026-12-03",
+      "release_id": 467651097,
       "assets": [
         {
-          "name": "zapret-discord-youtube-1.10.4.zip",
+          "name": "zapret-discord-youtube-2.0.0.zip",
           "label": "Windows · ZIP",
           "os": "Windows",
           "key": "zip",
-          "url": "https://github.com/Flowseal/zapret-discord-youtube/releases/download/1.10.4/zapret-discord-youtube-1.10.4.zip",
-          "size": 1518649
+          "url": "https://github.com/Flowseal/zapret-discord-youtube/releases/download/2.0.0/zapret-discord-youtube-2.0.0.zip",
+          "size": 1795254
         },
         {
-          "name": "zapret-discord-youtube-1.10.4.rar",
+          "name": "zapret-discord-youtube-2.0.0.rar",
           "label": "Windows · RAR",
           "os": "Windows",
           "key": "",
-          "url": "https://github.com/Flowseal/zapret-discord-youtube/releases/download/1.10.4/zapret-discord-youtube-1.10.4.rar",
-          "size": 1291935
+          "url": "https://github.com/Flowseal/zapret-discord-youtube/releases/download/2.0.0/zapret-discord-youtube-2.0.0.rar",
+          "size": 1542139
         },
         {
-          "name": "zapret-discord-youtube-1.10.4.tar.gz",
+          "name": "zapret-discord-youtube-2.0.0.tar.gz",
           "label": "Windows · TAR.GZ",
           "os": "Windows",
           "key": "",
-          "url": "https://github.com/Flowseal/zapret-discord-youtube/releases/download/1.10.4/zapret-discord-youtube-1.10.4.tar.gz",
-          "size": 1500043
+          "url": "https://github.com/Flowseal/zapret-discord-youtube/releases/download/2.0.0/zapret-discord-youtube-2.0.0.tar.gz",
+          "size": 1766465
         }
       ]
     },
