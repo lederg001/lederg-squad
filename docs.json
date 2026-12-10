@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T21:08:56.608628+00:00",
+  "generated_at": "2026-12-10T10:27:03.734206+00:00",
   "projects": {
     "zapret": {
       "repo": "Flowseal/zapret-discord-youtube",
-      "updated_at": "2026-12-09T21:08:57.112028+00:00",
+      "updated_at": "2026-12-10T10:27:04.324657+00:00",
       "sections": [
         {
           "title": "README · установка, стратегии и диагностика",
@@ -14,7 +14,7 @@
     },
     "byebye": {
       "repo": "romanvht/ByeByeDPI",
-      "updated_at": "2026-12-09T21:08:57.643436+00:00",
+      "updated_at": "2026-12-10T10:27:04.856836+00:00",
       "sections": [
         {
           "title": "README · ByeByeDPI Android",
@@ -25,7 +25,7 @@
     },
     "tgproxy": {
       "repo": "Flowseal/tg-ws-proxy",
-      "updated_at": "2026-12-09T21:08:58.464073+00:00",
+      "updated_at": "2026-12-10T10:27:06.696003+00:00",
       "sections": [
         {
           "title": "README · обзор и быстрый старт",
@@ -51,7 +51,7 @@
     },
     "tgproxyandroid": {
       "repo": "kamenwwcpp/tg-ws-proxy-android",
-      "updated_at": "2026-12-09T21:08:58.926274+00:00",
+      "updated_at": "2026-12-10T10:27:07.250288+00:00",
       "sections": [
         {
           "title": "README · Telegram WS Proxy Android",
