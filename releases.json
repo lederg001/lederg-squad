@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:27:03.734188+00:00",
+  "generated_at": "2026-12-11T05:54:41.986491+00:00",
   "projects": {
     "zapret": {
       "repo": "Flowseal/zapret-discord-youtube",
@@ -35,49 +35,49 @@
     },
     "byebye": {
       "repo": "romanvht/ByeByeDPI",
-      "version": "v.1.8.2",
-      "published": "2026-10-02",
-      "release_id": 401568130,
+      "version": "v.1.8.3",
+      "published": "2026-12-10",
+      "release_id": 476905976,
       "assets": [
         {
-          "name": "ByeByeDPI-v1.8.2-universal-release.apk",
+          "name": "ByeByeDPI-v1.8.3-universal-release.apk",
           "label": "Android · Universal · APK",
           "os": "Android",
           "key": "universal",
-          "url": "https://github.com/romanvht/ByeByeDPI/releases/download/v.1.8.2/ByeByeDPI-v1.8.2-universal-release.apk",
-          "size": 3332888
+          "url": "https://github.com/romanvht/ByeByeDPI/releases/download/v.1.8.3/ByeByeDPI-v1.8.3-universal-release.apk",
+          "size": 3338041
         },
         {
-          "name": "ByeByeDPI-v1.8.2-arm64-v8a-release.apk",
+          "name": "ByeByeDPI-v1.8.3-arm64-v8a-release.apk",
           "label": "Android · ARM64 · APK",
           "os": "Android",
           "key": "",
-          "url": "https://github.com/romanvht/ByeByeDPI/releases/download/v.1.8.2/ByeByeDPI-v1.8.2-arm64-v8a-release.apk",
-          "size": 2771087
+          "url": "https://github.com/romanvht/ByeByeDPI/releases/download/v.1.8.3/ByeByeDPI-v1.8.3-arm64-v8a-release.apk",
+          "size": 2776228
         },
         {
-          "name": "ByeByeDPI-v1.8.2-armeabi-v7a-release.apk",
+          "name": "ByeByeDPI-v1.8.3-armeabi-v7a-release.apk",
           "label": "Android · 32-bit / x86 · APK",
           "os": "Android",
           "key": "",
-          "url": "https://github.com/romanvht/ByeByeDPI/releases/download/v.1.8.2/ByeByeDPI-v1.8.2-armeabi-v7a-release.apk",
-          "size": 2748792
+          "url": "https://github.com/romanvht/ByeByeDPI/releases/download/v.1.8.3/ByeByeDPI-v1.8.3-armeabi-v7a-release.apk",
+          "size": 2753942
         },
         {
-          "name": "ByeByeDPI-v1.8.2-x86-release.apk",
+          "name": "ByeByeDPI-v1.8.3-x86-release.apk",
           "label": "Android · 32-bit / x86 · APK",
           "os": "Android",
           "key": "",
-          "url": "https://github.com/romanvht/ByeByeDPI/releases/download/v.1.8.2/ByeByeDPI-v1.8.2-x86-release.apk",
-          "size": 2774873
+          "url": "https://github.com/romanvht/ByeByeDPI/releases/download/v.1.8.3/ByeByeDPI-v1.8.3-x86-release.apk",
+          "size": 2780014
         },
         {
-          "name": "ByeByeDPI-v1.8.2-x86_64-release.apk",
+          "name": "ByeByeDPI-v1.8.3-x86_64-release.apk",
           "label": "Android · x64 · APK",
           "os": "Android",
           "key": "",
-          "url": "https://github.com/romanvht/ByeByeDPI/releases/download/v.1.8.2/ByeByeDPI-v1.8.2-x86_64-release.apk",
-          "size": 2778155
+          "url": "https://github.com/romanvht/ByeByeDPI/releases/download/v.1.8.3/ByeByeDPI-v1.8.3-x86_64-release.apk",
+          "size": 2783305
         }
       ]
     },
